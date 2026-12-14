@@ -1,6 +1,6 @@
 cask "micmute" do
-  version "0.2.0"
-  sha256 "b3f995503cfb55c1befeff769c2ca796fa8c0a55627784215383501cf54fb438"
+  version "0.3.0"
+  sha256 "0a42ef54ff52f19b3be972cce017d04c367222621a88f6f9212dba8b176993af"
 
   url "https://github.com/thismixer/MicMute/releases/download/v#{version}/MicMute-macOS-universal.zip"
   name "MicMute"
@@ -17,6 +17,7 @@ cask "micmute" do
   zap trash: [
     "~/Library/Application Support/MicMute",
     "~/Library/Caches/MicMute",
+    "~/Library/LaunchAgents/io.micmute.desktop.plist",
     "~/Library/Preferences/io.micmute.desktop.plist",
   ]
 end
